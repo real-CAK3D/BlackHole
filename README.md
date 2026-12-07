@@ -1,3 +1,5 @@
+> **BlackHole** is a copy of [Second Brain Black Hole](https://github.com/williamwasen/second-brain-black-hole) by williamwasen, based on the free MIT-licensed release 0.1.3.
+
 # Second Brain Black Hole
 
 A 3D map of your notes. One black hole sits in the middle, your notes orbit it as stars, and light bends around it. It runs on the GPU, fully on your computer: no server, no tracking, no network requests.
